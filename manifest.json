@@ -1,0 +1,10 @@
+{
+  "name": "NEON MIRROR DRIVE",
+  "short_name": "NeonDrive",
+  "description": "第一人稱像素視訊體感賽車",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070514",
+  "theme_color": "#35e8ff"
+}
